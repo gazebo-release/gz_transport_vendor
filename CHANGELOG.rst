@@ -2,8 +2,8 @@
 Changelog for package gz_transport_vendor
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.3.7 (2026-12-03)
+------------------
 * Bump version to 15.2.1 (`#32 <https://github.com/gazebo-release/gz_transport_vendor/issues/32>`_)
 * Contributors: Carlos Agüero
 
